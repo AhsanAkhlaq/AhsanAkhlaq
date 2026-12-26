@@ -75,11 +75,8 @@ An Urdu dialogue experiment exploring how tokenization and training a model to r
 
 ## Open source
 
-I like contributing small fixes with a reproducible failure. Here are three proposals you can review.
-
-- **[Langflow #15051](https://github.com/langflow-ai/langflow/pull/15051)** — Limit message history reads to keep large conversations from freezing the editor.
-- **[Sinetrace #11](https://github.com/sinetrace/agent-harness-smoke/pull/11)** — Keep unrelated JSON files from breaking report collection.
-- **[Sinetrace #13](https://github.com/sinetrace/agent-harness-smoke/pull/13)** — Reject invalid repeat counts before they silently change the number of trials.
+- **[Langflow](https://github.com/langflow-ai/langflow)** — Improving API performance for large chat histories and session lists.
+- **[Sinetrace · Agent Harness Smoke](https://github.com/sinetrace/agent-harness-smoke)** — Improving reliability in evaluation planning and report collection.
 
 ## Education & recognition
 
