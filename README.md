@@ -1,4 +1,4 @@
-![Muhammad Ahsan Ikhlaq — AI and Software Engineer](./signal.svg)
+![Muhammad Ahsan Ikhlaq — AI and Software Engineer](./waveform.svg)
 
 I build real-time voice agents and multilingual AI systems. I’m particularly interested in how speech models handle conversations that switch between Urdu and English.
 
