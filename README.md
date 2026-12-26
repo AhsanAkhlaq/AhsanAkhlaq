@@ -6,7 +6,7 @@
 <a href="#open-source-contributions"><img src="./open.svg" alt="Open source" height="36"></a>
 </p>
 
-I build voice and chat agents at **ExpertFlow**. I’m especially interested in how AI handles interruptions and conversations that switch between Urdu and English.
+I build voice and chat agents. I’m especially interested in how AI handles interruptions and conversations that switch between Urdu and English.
 
 **Currently building VoiceLens** — An offline debugger that compares what a voice agent generated, what actually played and what the agent saved in its history.
 
@@ -75,15 +75,6 @@ A space game I wrote in x86 assembly. Run it in DOSBox or [read the development 
 </tr>
 </table>
 
-## Experience
-
-| Role | What I worked on |
-| --- | --- |
-| **AI Engineer • ExpertFlow** | Voice and chat orchestration with LiveKit, Jambonz, ElevenLabs, Langflow and n8n. |
-| **Generative AI Engineer • The Cerebral** | Python automation and backend development, from research through testing and deployment. |
-| **Teaching Assistant • FAST-NUCES** | Mentored 500+ students across programming, mathematics, computer networks and AI. |
-| **AI Intern • CodeAlpha** | Evaluated models for credit risk, speech emotion and handwritten character recognition. |
-
 ## Tech Stack
 
 ### Languages
@@ -118,14 +109,6 @@ A space game I wrote in x86 assembly. Run it in DOSBox or [read the development 
 
 - **[Langflow](https://github.com/langflow-ai/langflow)** — A visual development platform for building AI agents and connecting language models, tools and data sources into workflows.
 - **[Sinetrace · Agent Harness Smoke](https://github.com/sinetrace/agent-harness-smoke)** — A benchmark for comparing how coding agents approach the same software engineering tasks through execution traces and automated checks.
-
-## Education & recognition
-
-**BS Computer Science · FAST-NUCES** — 3.79/4.0 CGPA
-
-- 🏅 Gold and silver medals · Dean’s Honors List for eight consecutive semesters
-- 🇵🇰 99.2nd percentile in Pakistan’s HEC National Skill Competency Test
-- 🎓 Deep Learning Specialization · DeepLearning.AI
 
 ---
 
