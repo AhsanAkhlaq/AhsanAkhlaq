@@ -1,9 +1,8 @@
-# Muhammad Ahsan Ikhlaq
-**AI & Software Engineer** · Real-time voice systems · Multilingual NLP · Developer tools
+![Muhammad Ahsan Ikhlaq — AI and Software Engineer](./signal.svg)
 
-I build conversational systems and work on the engineering behind them, from streaming speech to retrieving context and testing model behavior. I’m especially interested in what happens when a caller interrupts an AI mid-sentence or switches between Urdu and English.
+I build real-time voice agents and multilingual AI systems. I’m particularly interested in how speech models handle conversations that switch between Urdu and English.
 
-[Voice AI](https://github.com/AhsanAkhlaq/VoiceLead-Ai) · [Urdu NLP](https://github.com/AhsanAkhlaq/Urdu-RomanUrdu_BiLSTM-based_NMT) · [Open-source work](https://github.com/pulls?q=is%3Apr+author%3AAhsanAkhlaq+is%3Apublic)
+**Currently exploring** · How much of an interrupted reply did the caller actually hear? I’m building an offline timeline to compare speech generation with playback.
 
 ## Selected projects
 
@@ -16,10 +15,11 @@ I build conversational systems and work on the engineering behind them, from str
 
 ## Open source
 
-I like turning unexpected behavior into small, reproducible test cases. Two proposed fixes for [Sinetrace](https://github.com/sinetrace/agent-harness-smoke) show how a single input can change an evaluation.
+I like turning unexpected behavior into reproducible test cases. Here are a few changes I’ve proposed.
 
-- [Report discovery](https://github.com/sinetrace/agent-harness-smoke/pull/11) — Skip unrelated JSON values so one file cannot stop the entire collection.
-- [Trial planning](https://github.com/sinetrace/agent-harness-smoke/pull/13) — Catch invalid repeat counts before they silently change the number of trials.
+- [Langflow · Message history](https://github.com/langflow-ai/langflow/pull/15051) — Limit history reads so large conversations don’t freeze the editor.
+- [Sinetrace · Report discovery](https://github.com/sinetrace/agent-harness-smoke/pull/11) — Skip unrelated JSON values so one file cannot stop the entire collection.
+- [Sinetrace · Trial planning](https://github.com/sinetrace/agent-harness-smoke/pull/13) — Catch invalid repeat counts before they silently change the number of trials.
 
 ## Tools I work with
 
