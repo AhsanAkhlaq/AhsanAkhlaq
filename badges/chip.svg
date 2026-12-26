@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="30" role="img" aria-label="Groq">
+<title>Groq</title>
+<rect width="100%" height="100%" fill="#ff8355"/>
+<g transform="translate(10 7) scale(.6667)" fill="#111827"><path fill="none" stroke="#111827" stroke-width="2" d="M5 5h14v14H5zM9 9h6v6H9zM9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4M19 9h4m-4 6h4"/></g>
+<text x="33" y="19" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="bold" letter-spacing="1" textLength="31" lengthAdjust="spacingAndGlyphs" fill="#111827">GROQ</text>
+</svg>

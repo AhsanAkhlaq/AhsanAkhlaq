@@ -1,0 +1,1 @@
+Brand icons adapted from [Simple Icons](https://github.com/simple-icons/simple-icons/tree/a338307deef6e0736d05b83bc93573210a267ba7) (CC0). Trademarks belong to their respective owners. The database, phone, waveform, chip and cloud symbols are generic illustrations.

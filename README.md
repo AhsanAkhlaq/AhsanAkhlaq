@@ -3,15 +3,12 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/muhammad-ahsan-ikhlaq/"><img src="./linkedin.svg" alt="LinkedIn" height="36"></a>&nbsp;
 <a href="#selected-work"><img src="./projects.svg" alt="Projects" height="36"></a>&nbsp;
-<a href="#open-source"><img src="./open.svg" alt="Open source" height="36"></a>
+<a href="#open-source-contributions"><img src="./open.svg" alt="Open source" height="36"></a>
 </p>
 
-## Hi, I'm Ahsan 👋
+I build voice and chat agents at **ExpertFlow**. I’m especially interested in how AI handles interruptions and conversations that switch between Urdu and English.
 
-I’m an AI Engineer at **ExpertFlow**, where I build voice and chat agents, retrieval pipelines and the services that run them on Kubernetes. My work spans the whole conversation, from a caller’s first words to the data a business needs after the call.
-
-**On my workbench — VoiceLens** 🎙️<br>
-What happens when an AI generates three seconds of speech and the caller interrupts after one? I built an offline debugger that puts playback events next to the conversation history so I can spot what the agent may have assumed the caller heard.
+**Currently building VoiceLens** — An offline debugger that compares what a voice agent generated, what actually played and what the agent saved in its history.
 
 ## Selected work
 
@@ -67,16 +64,40 @@ An Urdu dialogue experiment exploring how tokenization and training a model to r
 | **Teaching Assistant • FAST-NUCES** | Mentored 500+ students across programming, mathematics, computer networks and AI. |
 | **AI Intern • CodeAlpha** | Evaluated models for credit risk, speech emotion and handwritten character recognition. |
 
-## Tools I use
+## Tech Stack
 
-**Languages**　`Python` `C++` `Java` `SQL` `Dart`<br>
-**AI & retrieval**　`PyTorch` `TensorFlow` `Hugging Face` `FAISS`<br>
-**Infrastructure**　`Docker` `Kubernetes` `AWS` `Supabase` `Firebase`
+### Languages
 
-## Open source
+![Python](./badges/python.svg) ![C++](./badges/cplusplus.svg) ![Java](./badges/openjdk.svg) ![SQL](./badges/db.svg) ![Dart](./badges/dart.svg)
 
-- **[Langflow](https://github.com/langflow-ai/langflow)** — Improving API performance for large chat histories and session lists.
-- **[Sinetrace · Agent Harness Smoke](https://github.com/sinetrace/agent-harness-smoke)** — Improving reliability in evaluation planning and report collection.
+### Voice AI
+
+![LiveKit](./badges/livekit.svg) ![Deepgram](./badges/deepgram.svg) ![ElevenLabs](./badges/elevenlabs.svg) ![Jambonz](./badges/voice.svg) ![Twilio](./badges/phone.svg)
+
+### AI & Machine Learning
+
+![PyTorch](./badges/pytorch.svg) ![TensorFlow](./badges/tensorflow.svg) ![Hugging Face](./badges/huggingface.svg) ![FAISS](./badges/meta.svg) ![Groq](./badges/chip.svg)
+
+### Agents & Automation
+
+![Langflow](./badges/langflow.svg) ![n8n](./badges/n8n.svg)
+
+### Web & APIs
+
+![FastAPI](./badges/fastapi.svg) ![Vue.js](./badges/vuedotjs.svg) ![Streamlit](./badges/streamlit.svg)
+
+### Databases
+
+![Supabase](./badges/supabase.svg) ![Firebase](./badges/firebase.svg)
+
+### Cloud & DevOps
+
+![Docker](./badges/docker.svg) ![Kubernetes](./badges/kubernetes.svg) ![AWS](./badges/cloud.svg) ![Git](./badges/git.svg) ![GitHub Actions](./badges/githubactions.svg)
+
+## Open source contributions
+
+- **[Langflow](https://github.com/langflow-ai/langflow)** — A visual development platform for building AI agents and connecting language models, tools and data sources into workflows.
+- **[Sinetrace · Agent Harness Smoke](https://github.com/sinetrace/agent-harness-smoke)** — A benchmark for comparing how coding agents approach the same software engineering tasks through execution traces and automated checks.
 
 ## Education & recognition
 
