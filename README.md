@@ -53,6 +53,26 @@ An Urdu dialogue experiment exploring how tokenization and training a model to r
 
 </td>
 </tr>
+<tr>
+<td valign="top">
+
+### 💳 [Credit Default Prediction API](https://github.com/AhsanAkhlaq/CreditScoringModel)
+
+A web app that estimates the risk of a missed credit card payment. I trained a random forest on the UCI dataset and served predictions through a containerized API.
+
+`Random Forest` `FastAPI` `Docker`
+
+</td>
+<td valign="top">
+
+### 🚀 [Astro Cascade](https://github.com/AhsanAkhlaq/Astro-Cascade-)
+
+A space game I wrote in x86 assembly. Run it in DOSBox or [read the development story](https://medium.com/@muhammad.ahsan.akhlaq/unleash-the-galactic-fury-astro-cascade-a-space-odyssey-in-assembly-language-by-muhammad-ahsan-2933ae024018).
+
+`x86 Assembly` `NASM` `DOSBox`
+
+</td>
+</tr>
 </table>
 
 ## Experience
